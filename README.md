@@ -16,6 +16,8 @@ Not much to say yet, I like metaprogramming, graphics and physics.
 |---|---|---|---|---|
 | [<img src="imgs/march2.png" width="125" height="125">](https://github.com/Barzoius/RayMarcher) | [<img src="imgs/terrain2.png" width="125" height="125">](https://github.com/Barzoius/TERRAIN_GENERATION) |[<img src="imgs/bezier.png" width="125" height="125">](https://github.com/Barzoius/BezierCurves) |[<img src="imgs/station.png" width="125" height="125">](https://github.com/Barzoius/LostStation) | [<img src="imgs/FX.png" width="125" height="125">](https://github.com/Barzoius/BarziFX)|
 
-| | | | |
-|---|---|---|---|
-| [<img src="imgs/quadtree.png" width="125" height="125">](https://github.com/Barzoius/Algo) | [<img src="imgs/WAMOLE.png" width="125" height="125">](https://github.com/Barzoius/Whac-A-Mole)| [<img src="imgs/Gamma.png" width="125" height="125">](https://github.com/Barzoius/TheRayTracingWay) | [<img src="imgs/cfr1.png" width="125" height="125">](https://github.com/Barzoius/2ManLiersGame)|
+| | | | | |
+|---|---|---|---|---|
+| [<img src="imgs/bloomboard.png" width="125" height="125">](https://github.com/Barzoius/Bloom-Boards) | [<img src="imgs/WAMOLE.png" width="125" height="125">](https://github.com/Barzoius/Whac-A-Mole)| [<img src="imgs/Gamma.png" width="125" height="125">](https://github.com/Barzoius/TheRayTracingWay) | [<img src="imgs/cfr1.png" width="125" height="125">](https://github.com/Barzoius/2ManLiersGame)| [<img src="imgs/quadtree.png" width="125" height="125">](https://github.com/Barzoius/Algo)| 
+
+ 
